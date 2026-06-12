@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Moda Auténtica</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#fdfdfd;color:#333}
+header{background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),url('https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=1200');background-size:cover;background-position:center;height:90vh;display:flex;justify-content:center;align-items:center;text-align:center;color:white;padding:20px}
+.hero h1{font-size:3rem;margin-bottom:15px}
+.hero p{font-size:1.2rem;margin-bottom:20px}
+.btn{display:inline-block;background:#25D366;color:white;text-decoration:none;padding:12px 25px;border-radius:30px;font-weight:bold}
+section{padding:60px 8%}
+.titulo{text-align:center;margin-bottom:40px;font-size:2rem}
+.productos{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px}
+.card{border-radius:15px;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,.1)}
+.card img{width:100%;height:280px;object-fit:cover}
+.card-body{padding:20px}
+.precio{color:#e91e63;font-size:1.3rem;font-weight:bold;margin:10px 0}
+.femenino{background:#fff5f8}
+.masculino{background:#f2f4f7}
+.about{background:#fafafa;text-align:center}
+.contacto{max-width:700px;margin:auto}
+form{display:flex;flex-direction:column;gap:15px}
+input,textarea{padding:12px;border:1px solid #ccc;border-radius:8px}
+button{background:#111;color:white;border:none;padding:12px;border-radius:8px}
+footer{background:#111;color:white;text-align:center;padding:20px}
+</style>
+</head>
+<body>
+<header>
+<div class="hero">
+<h1>Moda Auténtica</h1>
+<p>Elegancia, estilo y calidad en cada cartera y billetera.</p>
+<a class="btn" href="https://wa.me/543704541344">Comprar por WhatsApp</a>
+</div>
+</header>
+
+<section>
+<h2 class="titulo">Productos Destacados</h2>
+<div class="productos">
+<div class="card femenino">
+<img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600">
+<div class="card-body"><h3>Cartera Elegance</h3><p>Diseño moderno para cualquier ocasión.</p><div class="precio">$25.000</div></div>
+</div>
+<div class="card femenino">
+<img src="https://images.unsplash.com/photo-1591561954557-26941169b49e?w=600">
+<div class="card-body"><h3>Billetera Rose</h3><p>Práctica y elegante.</p><div class="precio">$12.000</div></div>
+</div>
+<div class="card masculino">
+<img src="https://images.unsplash.com/photo-1627123424574-724758594e93?w=600">
+<div class="card-body"><h3>Billetera Classic</h3><p>Diseño sobrio y profesional.</p><div class="precio">$15.000</div></div>
+</div>
+</div>
+</section>
+
+<section class="about">
+<h2 class="titulo">Quiénes Somos</h2>
+<p>Moda Auténtica ofrece carteras y billeteras para hombres y mujeres con calidad, estilo y buenos precios.</p>
+<p><a href="https://www.instagram.com/moda__autentica___?igsh=bjBpdzVyOHdibmJ3">Instagram</a></p>
+</section>
+
+<section>
+<h2 class="titulo">Contáctanos</h2>
+<div class="contacto">
+<form>
+<input placeholder="Nombre">
+<input placeholder="Correo electrónico">
+<textarea rows="5" placeholder="Mensaje"></textarea>
+<button type="submit">Enviar</button>
+</form>
+</div>
+</section>
+
+<footer>
+<p>WhatsApp: 3704541344</p>
+</footer>
+</body>
+</html>
